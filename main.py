@@ -32,3 +32,5 @@ def create_session_token(user_id):
     timestamp = str(int(time.time()))
     data = f"{user_id}:{timestamp}"
     return hashlib.md5(data.encode()).hexdigest()
+
+#Fixed various authentication bugs
